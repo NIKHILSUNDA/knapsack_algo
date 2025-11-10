@@ -1,0 +1,70 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #c7d2fe, #bbf7d0);
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  width: 80%;
+  margin: 0 auto;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.15);
+}
+
+input, select {
+  margin: 5px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1e40af;
+}
+
+.item-box {
+  background: #f9fafb;
+  padding: 10px;
+  margin: 10px auto;
+  width: 60%;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.output-section {
+  margin-top: 20px;
+  text-align: center;
+}
+
+#selectedItems {
+  margin-top: 10px;
+  padding: 10px;
+  background: #f0fdf4;
+  border-radius: 10px;
+  width: 60%;
+  margin: 10px auto;
+  font-size: 16px;
+}
+
+h1 {
+  color: #1e3a8a;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #555;
+}

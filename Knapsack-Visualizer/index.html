@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Knapsack Problem Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎒 Knapsack Problem Visualizer</h1>
+
+    <div class="input-section">
+      <label>Number of Items:</label>
+      <input type="number" id="numItems" min="1" max="10" />
+      <button onclick="generateInputs()">Generate Inputs</button>
+    </div>
+
+    <div id="itemsInput"></div>
+
+    <div class="capacity-section">
+      <label>Enter Bag Capacity:</label>
+      <input type="number" id="capacity" />
+
+      <label>Select Algorithm:</label>
+      <select id="algoType">
+        <option value="01">0/1 Knapsack</option>
+        <option value="fractional">Fractional Knapsack</option>
+      </select>
+
+      <button onclick="solveKnapsack()">Solve</button>
+    </div>
+
+    <div class="output-section">
+      <h2>Result:</h2>
+      <p id="maxValue"></p>
+      <div id="selectedItems"></div>
+    </div>
+
+    <footer>
+      <p>Dual Knapsack Problem Visualizer</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
